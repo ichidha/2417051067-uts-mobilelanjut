@@ -69,24 +69,21 @@ class ProfilePage extends StatelessWidget {
 
               // Tombol Logout
               Center(
-                child: Material(
-                  color: const Color(0xFFD62222),
-                  borderRadius: BorderRadius.circular(28),
-                  child: InkWell(
+                child: Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 52,
+                    vertical: 14,
+                  ),
+                  decoration: BoxDecoration(
+                    color: const Color(0xFFD62222),
                     borderRadius: BorderRadius.circular(28),
-                    child: Container(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 52,
-                        vertical: 14,
-                      ),
-                      child: const Text(
-                        'Logout',
-                        style: TextStyle(
-                          fontSize: 16,
-                          fontWeight: FontWeight.w700,
-                          color: Colors.white,
-                        ),
-                      ),
+                  ),
+                  child: const Text(
+                    'Logout',
+                    style: TextStyle(
+                      fontSize: 16,
+                      fontWeight: FontWeight.w700,
+                      color: Colors.white,
                     ),
                   ),
                 ),
@@ -291,39 +288,36 @@ class ProfilePage extends StatelessWidget {
             Positioned(
               top: 14,
               right: 14,
-              child: InkWell(
-                borderRadius: BorderRadius.circular(20),
-                child: Container(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 14,
-                    vertical: 5,
+              child: Container(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 14,
+                  vertical: 5,
+                ),
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(20),
+                  border: Border.all(
+                    color: const Color(0xFF0E343C),
+                    width: 1,
                   ),
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(20),
-                    border: Border.all(
-                      color: const Color(0xFF0E343C),
-                      width: 1,
+                ),
+                child: const Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Icon(
+                      Icons.edit,
+                      size: 13,
+                      color: Color(0xFF0E343C),
                     ),
-                  ),
-                  child: const Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Icon(
-                        Icons.edit,
-                        size: 13,
+                    SizedBox(width: 5),
+                    Text(
+                      'Edit',
+                      style: TextStyle(
+                        fontSize: 12,
+                        fontWeight: FontWeight.w600,
                         color: Color(0xFF0E343C),
                       ),
-                      SizedBox(width: 5),
-                      Text(
-                        'Edit',
-                        style: TextStyle(
-                          fontSize: 12,
-                          fontWeight: FontWeight.w600,
-                          color: Color(0xFF0E343C),
-                        ),
-                      ),
-                    ],
-                  ),
+                    ),
+                  ],
                 ),
               ),
             ),
